@@ -1,0 +1,7 @@
+h=int(input("enter height of triangle"))
+b=int(input("enter base of triangle"))
+s1=int(input("enter length of side 1"))
+s2=int(input("enter length of side 2"))
+s3=int(input("enter length of side 3"))
+print(f"Area of triangle = {0.5*h*b}")
+print(f"Perieter of triangle = {s1+s2+s3}")
