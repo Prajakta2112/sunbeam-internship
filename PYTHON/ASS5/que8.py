@@ -1,0 +1,6 @@
+tp=(1,2,3,4,5,6,7,8,9,11)
+#print(f"!st num = {tp.}")
+print(f" first = {tp[0]}")
+print(f" last = {tp[-1]}")
+print(f" reverse = {tuple(reversed(tp))}")
+print(f"length = {len(tp)}")
